@@ -7,27 +7,44 @@
     <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
+    <header>
     <nav>
-        <ul class="nav_links">
-            <li><a href="#book_lists">Books</a></li>
-            <li><a href="#form">Add Book</a></li>
-            <li><a href="#contact">Contact</a></li>
+    <div class="logo"><a href="#"><img src="./assets/images/awesomebookslogo.png" alt=""></a></div>
+        <div class="nav_links">
+        <ul>
+            <li><a href="#list" id="listlink">List |</a></li>
+            <li><a href="#books" id="addbooklink">add new |</a></li>
+            <li><a href="#contact" id="contactlink">Contact</a></li>
         </ul>
+        </div>
     </nav>
-<div class="title">
-    <h1> All awesome Books</h1> 
-</div>
-<section class="booksLists">
+
+
+    <div class="date_time">
+        <p id="datetime"></p>
+    </div>
+
+    </header>
+
+
+
+<section id="booksLists">
+    <h2>All awesome books</h2>
     <div class="bookLists">
         <ul id="book_lists">
             
         </ul>
 </div>
     </section>
+
+
  
-<section class="form">
+<section class="forms">
+    
      <div class="book_form">
-        <form action="">
+      
+        <form class="form input" action="">
+            <h2>Add a new book</h2>
             <input type="text" placeholder="Full name" maxlength="300" required id="title">
             <input type="text" placeholder="Author" maxlength="300" required 
             id="author">
@@ -38,8 +55,26 @@
         </form>
         </div>
 </section>
+<section id ="contact_info" class="hidden_contact">
+    <div class="contact_info">
+        <h2 class="contact_details">Contact information</h2>
+        <p>Do you have any questions or you just want to say "Hello"?<br>
+        You can reach out to us!</p>
+        <ul>
+            <li>* Our email:email@mail.com</li>
+            <li>* Our phone:+123 456 789</li> 
+            <li>* Our address:Street name 22,8450 City, Country</li>
+        </ul>
+    </div>
+</section>
+<footer>
+    <div class="footer">
+    <p>copyright @ 2026</p>
 
-    <script src="./script.js"></script>
+    </div>
+</footer>
+
+    <script src="./assets/js/script.js"></script>
 
     
 </body>
